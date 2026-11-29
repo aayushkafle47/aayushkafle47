@@ -72,7 +72,8 @@ More project repositories and documented workflows will be added as they are dev
 
 ## 💼 Professional Experience
 
-- **Junior Engineer** — Apex Consultancy Pvt. Ltd. | June 2026 – Present
+- **Engineer** — Nepal Center for Engineering and Research | Dec 2026 - Present
+- **Junior Engineer** — Apex Consultancy Pvt. Ltd. | June 2026 – Nov 2026
 - **Research Associate (Volunteer)** — Nepal Research and Innovation Foundation, Public Policy Lab | August 2026 – Present
 - **Engineering Intern** — Locus Engineering Services Pvt. Ltd. | August 2025 – January 2026
 - **Research Assistant** — Institute of Engineering, Paschimanchal Campus | 2023 – 2026
